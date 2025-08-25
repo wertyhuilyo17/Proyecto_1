@@ -1,0 +1,10 @@
+const botonDepartamentos = document.getElementById('btn-departamentos');
+const main = document.getElementById('contenido-principal');
+const template = document.getElementById('template-departamentos');
+
+botonDepartamentos.addEventListener('click', function(event) {
+    event.preventDefault();
+    main.innerHTML = '';
+    const clon = template.content.cloneNode(true);
+    main.appendChild(clon);
+});
